@@ -3206,17 +3206,19 @@
     "entry_order_id": "O4HR6P-747DA-2RPFQL",
     "sl_order_txid": "OZSJQ6-63LXQ-MBQXYA",
     "protection_failed": false,
-    "status": "open",
-    "exit_price": null,
-    "exit_date": null,
+    "status": "closed",
+    "exit_price": 50157.00293650939,
+    "exit_date": "2026-12-04T08:06:00Z",
     "entry_fee_usdc": 0.13751,
-    "exit_fee_usdc": null,
-    "fees_usdc": null,
+    "exit_fee_usdc": 0.22,
+    "fees_usdc": 0.35751,
     "maker_or_taker": "maker",
     "maker_fill_seconds": 110.121747,
-    "pnl_gross_usdc": null,
-    "pnl_usdc": null,
-    "pnl_gross_pct": null,
-    "pnl_pct": null
+    "pnl_gross_usdc": -6.877359999999994,
+    "pnl_usdc": -7.234869999999994,
+    "pnl_gross_pct": -20.005736403530957,
+    "pnl_pct": -21.04570680229245,
+    "close_reason": "sl_hit",
+    "cycle_id": null
   }
 ]
